@@ -12,3 +12,5 @@ enum TestType {
   UX = "@UX",
   BugTracking = "@BugTracking",
 }
+
+export default TestType;
